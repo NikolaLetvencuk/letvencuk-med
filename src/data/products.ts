@@ -145,16 +145,6 @@ export const products: Product[] = [
     imgSlug: "mix-golica"
   },
   {
-    id: 12,
-    name: "Mix: Limun-đumbir-med",
-    description: "Osvežavajući mix protiv prehlade i virusa.",
-    longDescription: "Samo tri sastojka: naš med, limun i đumbir. Ljuti đumbir i kiselkasti limun u medu stvaraju moćan eliksir za grlo i disajne puteve.",
-    prices: [
-      { size: "400g", price: "700 RSD" }
-    ],    
-    image: "images/med_limun_djumbir_miks.webp"
-  },
-  {
     id: 20,
     name: "Krem med sa malinom",
     description: "Voćno i puno, sa prepoznatljivom aromom prave maline.",
@@ -188,7 +178,8 @@ export const products: Product[] = [
     longDescription: "Limun daje svežinu, đumbir blagu toplinu u grlu. Naš izbor za hladne dane i za one koji ne vole previše slatko.",
     prices: [
       { size: "teglica 120g", price: "300 RSD" },
-      { size: "teglica u poklon kutiji", price: "500 RSD" }
+      { size: "teglica u poklon kutiji", price: "500 RSD" },
+      { size: "400g", price: "900 RSD" }
     ],
     image: "images/v2/krem-limun-djumbir-960.webp",
     imgSlug: "krem-limun-djumbir",
@@ -271,7 +262,7 @@ export const products: Product[] = [
   },
   {
     id: 17,
-    name: "Medeni mečići",
+    name: "Medonja",
     description: "Med u flašici u obliku mede. Deca ga biraju sama.",
     longDescription: "Providna flašica u obliku meda, puni se livadskim ili bagremovim medom. Med se cedi bez kašike, pa je najlakši način da dete samo uzme med. Čest poklon za rođendane.",
     prices: [
@@ -306,7 +297,7 @@ export const products: Product[] = [
   // ── Gotovi poklon aranžmani (slike: public/aranzmani → public/images/v2 + public/images/aranzmani) ──
   {
     id: 30,
-    name: "Aranžman Veliki",
+    name: "Aranžman gajbica velika",
     description: "Livadski med 1kg, medovača 0.5l, polen, propolis, kašika za med i medenjak.",
     longDescription: "Naš najveći gotov aranžman. U njemu su: livadski med 1kg, medovača 0.5l, polen, propolis, drvena kašika za med i medenjak. Dekorišemo ga mašnom i natpisom po želji (slava, rođendan, praznik…).",
     prices: [{ size: "komplet", price: "3300 RSD" }],
@@ -316,13 +307,13 @@ export const products: Product[] = [
   },
   {
     id: 31,
-    name: "Aranžman sa velikom medovačom",
-    description: "Livadski med 400g, medovača 0.5l, polen, propolis kapi i medenjak.",
-    longDescription: "U aranžmanu su: livadski med 400g, medovača 0.5l, polen, propolis kapi i medenjak. Dekorišemo ga mašnom i natpisom po želji (slava, rođendan, praznik…).",
+    name: "Aranžman tacna saće produžena",
+    description: "Livadski med 400g, medovača 0.5l, polen, propolis i medenjak.",
+    longDescription: "U aranžmanu su: livadski med 400g, medovača 0.5l, polen, propolis i medenjak. Dekorišemo ga mašnom i natpisom po želji (slava, rođendan, praznik…).",
     prices: [{ size: "komplet", price: "2800 RSD" }],
     image: "images/v2/aranzman-2800-velika-960.webp",
     imgSlug: "aranzman-2800-velika",
-    images: [1, 2, 3].map(n => `images/aranzmani/aranzman-2800-velika-${n}.webp`)
+    images: [2, 3].map(n => `images/aranzmani/aranzman-2800-velika-${n}.webp`)
   },
   {
     id: 32,
@@ -336,9 +327,9 @@ export const products: Product[] = [
   },
   {
     id: 33,
-    name: "Aranžman sa malom medovačom i 1kg meda",
-    description: "Med 1kg, medovača 0.2l, polen, propolis kapi i medenjak.",
-    longDescription: "U aranžmanu su: med 1kg, medovača 0.2l, polen, propolis kapi i medenjak. Dekorišemo ga mašnom i natpisom po želji (slava, rođendan, praznik…).",
+    name: "Gajbica mala",
+    description: "Med 1kg, medovača 0.2l, polen, propolis i medenjak.",
+    longDescription: "U aranžmanu su: med 1kg, medovača 0.2l, polen, propolis i medenjak. Dekorišemo ga mašnom i natpisom po želji (slava, rođendan, praznik…).",
     prices: [{ size: "komplet", price: "2800 RSD" }],
     image: "images/v2/aranzman-2800-mala-960.webp",
     imgSlug: "aranzman-2800-mala",
@@ -346,17 +337,27 @@ export const products: Product[] = [
   },
   {
     id: 34,
-    name: "Aranžman sa malom medovačom",
-    description: "Livadski med 400g, medovača 0.2l, polen, propolis kapi i medenjak.",
-    longDescription: "U aranžmanu su: livadski med 400g, medovača 0.2l, polen, propolis kapi i medenjak. Dekorišemo ga mašnom i natpisom po želji (slava, rođendan, praznik…).",
+    name: "Tacna saće manja",
+    description: "Livadski med 400g, medovača 0.2l, polen, propolis i medenjak.",
+    longDescription: "U aranžmanu su: livadski med 400g, medovača 0.2l, polen, propolis i medenjak. Dekorišemo ga mašnom i natpisom po želji (slava, rođendan, praznik…).",
     prices: [{ size: "komplet", price: "2000 RSD" }],
     image: "images/v2/aranzman-2000-960.webp",
     imgSlug: "aranzman-2000",
-    images: [1, 2, 3, 4, 5, 6].map(n => `images/aranzmani/aranzman-2000-${n}.webp`)
+    images: [1, 3, 4, 6].map(n => `images/aranzmani/aranzman-2000-${n}.webp`)
+  },
+  {
+    id: 36,
+    name: "Elza korpica",
+    description: "Livadski med 400g, medovača 0.2l, polen, propolis i medenjak.",
+    longDescription: "U Elza korpici su: livadski med 400g, medovača 0.2l, polen, propolis i medenjak. Dekorišemo je mašnom i natpisom po želji (slava, rođendan, praznik…).",
+    prices: [{ size: "komplet", price: "2000 RSD" }],
+    image: "images/v2/aranzman-elza-960.webp",
+    imgSlug: "aranzman-elza",
+    images: [1, 2].map(n => `images/aranzmani/aranzman-elza-${n}.webp`)
   },
   {
     id: 35,
-    name: "Aranžman Mali",
+    name: "Bela korpica sa ručkom",
     description: "Livadski med 400g, medovača 0.2l i medenjak.",
     longDescription: "Mali aranžman za lepu pažnju. U njemu su: livadski med 400g, medovača 0.2l i medenjak. Dekorišemo ga mašnom i natpisom po želji.",
     prices: [{ size: "komplet", price: "1300 RSD" }],
@@ -387,11 +388,11 @@ export const productCategories = {
   },
   miks: {
     label: "Miksevi",
-    items: products.filter(p => [9, 10, 11, 12].includes(p.id))
+    items: products.filter(p => [9, 10, 11].includes(p.id))
   },
   aranzman: {
     label: "Aranžmani",
-    items: products.filter(p => [30, 31, 32, 33, 34, 35, 13].includes(p.id))
+    items: products.filter(p => [30, 31, 32, 33, 34, 36, 35, 13].includes(p.id))
   },
   ostalo: {
     label: "Ostalo",

@@ -26,7 +26,6 @@ export const newsPosts: NewsPost[] = [
 • Med, polen i propolis. Klasičan imuno-miks za svaki dan.
 • Med i kopriva. Za krvnu sliku i gvožđe.
 • Med, polen, propolis i golica. Mleveno seme bundeve, za mušku snagu.
-• Med, limun i đumbir. Za grlo i disajne puteve.
 
 Jedna kašika ujutru je dovoljna. Nema dodatog šećera ni konzervansa.`,
     images: ["images/sva_tri_miksa_mali_veliki.jpg"]
